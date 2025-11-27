@@ -18,7 +18,7 @@
 /out/
 .next
 node_modules
-.storybook
+
 # production
 /build
 
@@ -41,3 +41,5 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+.vercel

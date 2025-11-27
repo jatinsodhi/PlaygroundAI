@@ -45,12 +45,9 @@ export const AIProvider = ({ children }: { children: ReactNode }) => {
 
     // Initialize theme from local storage
     useEffect(() => {
-        const storedTheme = localStorage.getItem('theme') as 'light' | 'dark';
+        const storedTheme = localStorage.getItem('theme') as 'dark' | 'light';
         if (storedTheme) {
             setTheme(storedTheme);
-            document.documentElement.classList.toggle('dark', storedTheme === 'dark');
-        } else {
-            document.documentElement.classList.add('dark');
         }
     }, []);
 
